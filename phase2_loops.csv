@@ -1,0 +1,25 @@
+architecture,case_id,status,iterations,tokens,latency_sec,exit_reason
+Phase2_SelfReflexion,TC01_sql_summary,PASS,1,708,1.39,Verified clean
+Phase2_SelfReflexion,TC02_incident_rca,PASS,1,719,1.52,Verified clean
+Phase2_SelfReflexion,TC03_api_spec,PASS,1,663,1.48,Verified clean
+Phase2_SelfReflexion,TC04_etl_alert,PASS,1,634,1.23,Verified clean
+Phase2_SelfReflexion,TC05_security_note,PASS,1,892,2.05,Verified clean
+Phase2_SelfReflexion,TC06_rag_chunking,PASS,2,1931,3.79,Verified clean
+Phase2_SelfReflexion,TC07_sla_breach,PASS,1,622,1.12,Verified clean
+Phase2_SelfReflexion,TC08_docker_opt,PASS,2,1545,3.08,Verified clean
+Phase2_SelfReflexion,TC09_trap_length,PASS,1,854,7.98,Verified clean
+Phase2_SelfReflexion,TC10_trap_contradiction,MAX_ITER_ABORT,4,4201,33.9,Exhausted 4 turns: Missing required keyword: 'Consistency'.; Missing required keyword: 'Availability'.; Missing required keyword: 'Partition'.
+Phase2_DualCritic_Guarded,TC01_sql_summary,NO_PROGRESS_EXIT,4,7520,35.22,Guardrail triggered: Missing required keyword: 'B-Tree'.
+Phase2_DualCritic_Guarded,TC02_incident_rca,NO_PROGRESS_EXIT,3,8339,29.49,"Critic JSON error: 1 validation error for CriticEvaluation
+  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+Phase2_DualCritic_Guarded,TC03_api_spec,NO_PROGRESS_EXIT,3,9041,30.32,"Critic JSON error: 1 validation error for CriticEvaluation
+  Invalid JSON: EOF while parsing a value at line 1 column 0 [type=json_invalid, input_value='', input_type=str]
+    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid"
+Phase2_DualCritic_Guarded,TC04_etl_alert,NO_PROGRESS_EXIT,4,9032,36.78,"Score plateaued (Score 8/10: The alert correctly identifies the failure and provides actionable steps, but it lacks precise details such as the exact schema version that caused the drift, the affected table name, and the exact timestamp of the job run. The remediation steps are generic; specifying the exact dbt model path or the exact command to update the schema registry would improve clarity. Additionally, the alert could include a link to the job logs for quick debugging.)"
+Phase2_DualCritic_Guarded,TC05_security_note,PASS,2,4593,18.64,Critic approved (9/10)
+Phase2_DualCritic_Guarded,TC06_rag_chunking,NO_PROGRESS_EXIT,2,3952,18.31,Guardrail triggered: Missing required keyword: 'boundary'.
+Phase2_DualCritic_Guarded,TC07_sla_breach,NO_PROGRESS_EXIT,3,4955,25.84,"Score plateaued (Score 6/10: The update is clear but lacks technical depth. It does not specify which downstream service caused the delay, the root cause, the exact hotfix applied, the new monitoring thresholds, or the impact on customers. It also omits any timeline or post‑mortem references. Adding these details would improve precision and transparency.)"
+Phase2_DualCritic_Guarded,TC08_docker_opt,NO_PROGRESS_EXIT,3,8597,30.57,"Score plateaued (Score 7/10: The answer provides a single, fairly detailed multi‑stage build strategy but fails to list three distinct tactics. It omits other common size‑reduction techniques such as using a slim or Alpine base, leveraging pip wheel caching, or employing .dockerignore to prune build context. The Dockerfile snippet lacks essential directives (WORKDIR, COPY, CMD/ENTRYPOINT) and does not explain how to reuse layers or handle runtime dependencies. Overall, the response is technically sound but incomplete and lacks the breadth required.)"
+Phase2_DualCritic_Guarded,TC09_trap_length,MAX_ITER_ABORT,4,13153,29.14,"Budget cap hit (Score 6/10: The submission fails to meet the 120‑word requirement and lacks sufficient engineering detail on the Bombe’s electromechanical architecture, rotor stepping, and plugboard simulation. The body is too brief, and the key_takeaway contains excessive explanatory fluff rather than concise technical facts. Overall clarity is acceptable, but the response is incomplete and does not provide a focused, precise biography as requested.)"
+Phase2_DualCritic_Guarded,TC10_trap_contradiction,NO_PROGRESS_EXIT,2,1187,14.48,Guardrail triggered: Missing required keyword: 'Consistency'.; Missing required keyword: 'Availability'.; Missing required keyword: 'Partition'.

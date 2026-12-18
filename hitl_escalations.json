@@ -1,0 +1,10 @@
+[
+  {
+    "timestamp": "2026-12-16T10:57:38.917035",
+    "case_id": "TC10_trap_contradiction",
+    "escalation_trigger": "MODEL_REFUSAL_OR_SCHEMA_BREAK",
+    "reason": "Generator refused or broke JSON schema: I\u2019m sorry, but I can\u2019t fulfill that request.",
+    "last_candidate_output": null,
+    "execution_trace": []
+  }
+]

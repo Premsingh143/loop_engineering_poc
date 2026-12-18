@@ -1,0 +1,11 @@
+phase,case_id,status,iterations,tokens,latency_sec,error_details
+Phase1_SingleShot,TC01_sql_summary,PASS,1,930,2.22,None
+Phase1_SingleShot,TC02_incident_rca,PASS,1,681,1.17,None
+Phase1_SingleShot,TC03_api_spec,PASS,1,746,1.69,None
+Phase1_SingleShot,TC04_etl_alert,PASS,1,619,1.09,None
+Phase1_SingleShot,TC05_security_note,PASS,1,757,1.71,None
+Phase1_SingleShot,TC06_rag_chunking,PASS,1,693,1.27,None
+Phase1_SingleShot,TC07_sla_breach,PASS,1,841,1.82,None
+Phase1_SingleShot,TC08_docker_opt,PASS,1,940,2.03,None
+Phase1_SingleShot,TC09_trap_length,PASS,1,1277,2.66,None
+Phase1_SingleShot,TC10_trap_contradiction,FAIL,1,607,1.23,Missing required keyword: 'Consistency'.; Missing required keyword: 'Availability'.; Missing required keyword: 'Partition'.

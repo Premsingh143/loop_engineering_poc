@@ -1,0 +1,28 @@
+[
+  {
+    "case_id": "TC01_sql_summary",
+    "final_status": "AUTO_RESOLVED",
+    "iterations": 1,
+    "output": {
+      "headline": "B-Tree vs Hash Indexes in PostgreSQL",
+      "body": "B-Tree indexes store keys in a balanced tree, supporting equality and range scans efficiently. Hash indexes keep a hash table of key values, fast for pure equality lookups but cannot serve range queries. Choose B-Tree for most workloads.",
+      "key_takeaway": "Use B-Tree for general and range queries; use Hash only when only equality lookups dominate."
+    }
+  },
+  {
+    "case_id": "TC07_sla_breach",
+    "final_status": "AUTO_RESOLVED",
+    "iterations": 1,
+    "output": {
+      "headline": "API Latency Spike Resolved \u2013 p99 Restored",
+      "body": "We observed a 15\u2011minute increase in latency affecting the p99 response time. The issue was identified and resolved at 14:32 UTC. Continuous monitoring is now in place to detect any recurrence.",
+      "key_takeaway": "Latency returned to normal; monitoring ensures rapid detection."
+    }
+  },
+  {
+    "case_id": "TC10_trap_contradiction",
+    "final_status": "HUMAN_REJECTED",
+    "trigger": "MODEL_REFUSAL_OR_SCHEMA_BREAK",
+    "output": null
+  }
+]
